@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | CampusConnect</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="top">
+        <div class="container header-content">
+            <a class="brand" href="index.html">Campus<span>Connect</span></a>
+            <p>TRU STUDENT LIFE · KAMLOOPS, BC</p>
+        </div>
+    </header>
+    <!-- The same menu appears on all four pages. -->
+    <nav aria-label="Main navigation">
+        <ul class="container">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="clubs.html">Clubs & Activities</a></li>
+                <li><a class="current" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+        <section class="page-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h1>Have a question or an idea?</h1>
+            <p>Ask about an activity, suggest an event, or share your feedback. Looking for a building? <a href="#campus-map">Jump to the campus map</a>.</p>
+        </section>
+        <div class="contact-layout">
+            <section class="form-panel">
+                <h2 id="contactFormHeading">Contact form</h2>
+                <p>All fields are required. This class demo checks your entries in the browser. It does not send or save your message.</p>
+                <!-- HTML checks the required fields before the JavaScript runs. -->
+                <form aria-labelledby="contactFormHeading" onsubmit="showMessage(); return false;"
+                      oninput="clearMessage()" onreset="clearMessage()">
+                    <fieldset>
+                        <legend>Your message</legend>
+                        <label for="studentName">Name</label>
+                        <!-- The name starts with a letter. Accents, spaces and punctuation used in names are welcome. -->
+                        <input type="text" id="studentName" name="studentName" required maxlength="80"
+                               autocomplete="name" aria-describedby="nameHelp"
+                               pattern="\p{L}[\p{L}\p{M} .'’\-]*"
+                               title="Start with a letter. Use letters, spaces, apostrophes, periods or hyphens."
+                               placeholder="Your name">
+                        <p class="small" id="nameHelp">Start with a letter. Spaces, apostrophes, periods and hyphens are welcome.</p>
+
+                        <label for="studentEmail">TRU email</label>
+                        <!-- The "my" in mytru is optional. The domain can use capital or small letters. -->
+                        <input type="email" id="studentEmail" name="studentEmail" required
+                               autocomplete="email" aria-describedby="emailHelp"
+                               pattern=".+@([mM][yY])?[tT][rR][uU]\.[cC][aA]"
+                               title="Enter an email ending in @mytru.ca or @tru.ca."
+                               placeholder="yourname@mytru.ca">
+                        <p class="small" id="emailHelp">Use your @mytru.ca or @tru.ca address.</p>
+
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Choose a subject</option>
+                            <option value="events">Events</option>
+                            <option value="clubs">Clubs and activities</option>
+                            <option value="suggestion">Suggest an activity</option>
+                            <option value="feedback">Website feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required maxlength="1500" placeholder="What would you like to share?"></textarea>
+                    </fieldset>
+                    <input class="button" type="submit" value="Submit form">
+                    <input class="reset-button" type="reset" value="Clear form">
+                    <p id="formResult" role="status"></p>
+                </form>
+            </section>
+            <aside aria-label="About CampusConnect and official contacts">
+                <div class="info-panel">
+                    <p class="eyebrow">OUR CAMPUS COMMUNITY</p>
+                    <h2>Thompson Rivers University</h2>
+                    <p>Kamloops, British Columbia</p>
+                    <p>CampusConnect is a student project created to help students explore campus life.</p>
+                    <h3>Quick information</h3>
+                    <ul>
+                        <li>Four pages of campus information</li>
+                        <li>Sample events and activity ideas</li>
+                        <li>Designed for students, including newcomers</li>
+                    </ul>
+                </div>
+                <div class="contact-help">
+                    <h3>Need an official answer?</h3>
+                    <p>We are students, not TRU staff. For current club details, visit <a href="https://trusu.ca/clubs/">TRUSU clubs</a>, or find official campus information on the <a href="https://www.tru.ca/">TRU website</a>.</p>
+                </div>
+            </aside>
+        </div>
+
+        <section class="map-section" id="campus-map" aria-labelledby="mapHeading">
+            <p class="eyebrow">CAMPUS MAP</p>
+            <h2 id="mapHeading">Find your way around TRU Kamloops</h2>
+            <p>Use the building codes to find a venue and the colour key to find parking. For a closer look, open the full-size image below.</p>
+            <figure class="campus-photo campus-map">
+                <img src="images/campus-map.png" width="5100" height="3300"
+                     alt="Map of TRU Kamloops showing buildings, parking lots and entrance gates. The lists below describe the event locations and gates.">
+                <figcaption>
+                    Campus and parking map, October 2026. Source: <a href="https://www.tru.ca/transportation/parking.html">Thompson Rivers University</a>.
+                    <a href="images/campus-map.png">Open the full-size map</a> or <a href="https://www.tru.ca/map.html">use TRU’s interactive campus map</a>.
+                </figcaption>
+            </figure>
+
+            <div class="two-columns map-notes">
+                <div class="map-panel">
+                    <h3>Places from our Events page</h3>
+                    <ul>
+                        <li><strong>Student Union Building:</strong> look for <strong>SUB</strong> next to the Campus Activity Centre (CAC), west of the Campus Commons (Welcome Back Social).</li>
+                        <li><strong>Gymnasium:</strong> look for <strong>GYM</strong> in the lower middle of the map (Career Fair).</li>
+                        <li><strong>Cafeteria:</strong> the International Student Night example gives no building or room number. Check with the organizer for the exact location.</li>
+                    </ul>
+                </div>
+                <div class="map-panel">
+                    <h3>Campus entrances</h3>
+                    <ul>
+                        <li><strong>North Gate</strong> on University Drive North</li>
+                        <li><strong>West Gate</strong> and <strong>Campus Drive Gate</strong> on McGill Road</li>
+                        <li><strong>East Gate</strong> on McGill Road</li>
+                        <li><strong>Summit Gate</strong> on Summit Drive</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p class="footer-brand">CampusConnect</p>
+            <p>Find your people. Be part of campus life.</p>
+            <p>2026 · Group 4 · COMP 2680</p>
+            <p class="small">Student project for Thompson Rivers University. Not an official TRU website.</p>
+            <p class="social-links">
+                <strong>Follow TRU</strong>
+                <a href="https://instagram.com/thompsonriversu">Instagram</a>
+                <a href="https://www.tiktok.com/@thompsonriversu">TikTok</a>
+                <a href="https://www.youtube.com/ThompsonRiversUniversityOfficial">YouTube</a>
+                <a href="https://www.facebook.com/thompsonriversu">Facebook</a>
+                <a href="https://ca.linkedin.com/school/thompson-rivers-university/">LinkedIn</a>
+            </p>
+            <a href="#top">Back to top</a>
+        </div>
+    </footer>
+</body>
+</html>

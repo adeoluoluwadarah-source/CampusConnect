@@ -1,0 +1,188 @@
+/* Shared colours and spacing for the four pages. */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #20334a;
+    background-color: #f5f7fa;
+}
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+a { color: #184b71; }
+a:hover { color: #a44016; }
+a:focus, input:focus, select:focus, textarea:focus {
+    outline: 3px solid #e58a42;
+    outline-offset: 3px;
+}
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: 44px; margin: 12px 0 20px; }
+h2 { font-size: 28px; margin: 10px 0 18px; }
+h3 { font-size: 20px; margin: 12px 0; }
+p { margin: 0 0 16px; }
+header { background-color: #172d46; color: white; }
+.header-content { padding: 24px 0 20px; }
+.brand { font-size: 30px; font-weight: bold; color: white; text-decoration: none; }
+.brand span { color: #ffb36b; }
+.brand:hover { color: white; }
+header p { font-size: 12px; letter-spacing: 2px; margin: 4px 0 0; }
+nav { background-color: white; border-bottom: 1px solid #d9e1e9; }
+nav ul { padding: 0; list-style: none; }
+nav li { display: inline-block; }
+nav a { display: inline-block; padding: 16px 22px; text-decoration: none; font-weight: bold; border-bottom: 3px solid transparent; }
+nav a:hover, nav a.current { color: #172d46; background-color: #fff3e7; border-bottom-color: #d96a26; }
+main { padding-bottom: 50px; }
+section { margin: 35px 0; }
+.eyebrow { font-size: 13px; font-weight: bold; letter-spacing: 1.5px; color: #81501f; margin-bottom: 10px; }
+.hero {
+    background-color: #203c58;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    padding: 45px;
+    border-radius: 8px;
+}
+.hero h1 { font-size: 48px; }
+.hero .eyebrow { color: #ffbd81; }
+.hero > div > p { max-width: 560px; }
+.hero figcaption { color: #e5edf5; }
+.hero figcaption a, .light-link { color: white; }
+.light-link { display: inline-block; margin: 14px 0 0 16px; }
+.button {
+    display: inline-block;
+    border: 1px solid #ec984f;
+    border-radius: 4px;
+    padding: 12px 20px;
+    background-color: #ffb36b;
+    color: #172d46;
+    text-decoration: none;
+    font: bold 16px Arial, sans-serif;
+    cursor: pointer;
+}
+.button:hover { color: #172d46; background-color: #ffc992; }
+.notice { padding: 12px 16px; background-color: #edf1f6; border-left: 4px solid #617b94; font-size: 14px; }
+.three-columns { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
+.two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.card, .club-card, .event-detail, .form-panel { background-color: white; border: 1px solid #dce3ea; border-radius: 6px; }
+.event-strip { padding: 22px; background-color: #dae7ee; }
+.career { background-color: #f4e3d1; }
+.culture { background-color: #e5e0f0; }
+.date { display: inline-block; width: 65px; background-color: white; padding: 5px 8px; text-align: center; font-size: 12px; font-weight: bold; border-radius: 4px; }
+.date strong { display: block; font-size: 30px; line-height: 1.2; }
+.tag { display: inline-block; margin-left: 14px; font-weight: bold; }
+.card-body { padding: 22px; }
+.card-body h3 { min-height: 48px; }
+.card-body a, .club-card a { font-weight: bold; }
+.event-time { font-weight: bold; font-size: 14px; }
+.welcome { padding: 30px; background-color: #e9eef4; border-radius: 6px; }
+.quick-links a { display: block; padding: 7px 0; border-bottom: 1px solid #cbd5df; }
+.page-heading { padding: 15px 0 5px; max-width: 850px; }
+.jump-links { margin: 25px 0; }
+.jump-links a { display: inline-block; margin: 0 12px 10px 0; padding: 8px 14px; background-color: white; border: 1px solid #ccd7e1; border-radius: 4px; }
+.event-detail { padding: 30px; margin: 25px 0; }
+.detail-heading { display: grid; grid-template-columns: 80px 1fr; gap: 12px; margin-bottom: 25px; align-items: center; }
+.detail-heading .date { background-color: #fff0df; }
+.detail-heading h2 { margin-bottom: 0; }
+.detail-heading .eyebrow { margin-bottom: 5px; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; font-weight: bold; margin-bottom: 10px; }
+th, td { border: 1px solid #d5dfe8; text-align: left; padding: 10px; }
+th { width: 25%; }
+tr:nth-child(odd) { background-color: #f1f5f8; }
+.club-card { padding: 30px; border-top: 5px solid #64849a; }
+#sports { border-top-color: #c87a39; }
+#arts { border-top-color: #8a76a4; }
+#volunteering { border-top-color: #659181; }
+li { margin-bottom: 6px; }
+nav li { margin-bottom: 0; }
+.contact-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 28px; }
+.form-panel { margin: 0; padding: 30px; }
+fieldset { border: 1px solid #d5dfe8; padding: 20px; margin: 20px 0; min-width: 0; }
+legend { font-weight: bold; padding: 0 8px; }
+label { display: block; font-weight: bold; margin: 14px 0 6px; }
+input[type="text"], input[type="email"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    font: inherit;
+    color: #20334a;
+    background-color: white;
+    border: 1px solid #a7b7c6;
+    border-radius: 3px;
+}
+textarea { resize: vertical; }
+input:focus:invalid, textarea:focus:invalid, select:focus:invalid { border-color: #a83232; }
+.reset-button { background-color: white; color: #20334a; border: 1px solid #a7b7c6; border-radius: 4px; padding: 12px 20px; font: bold 16px Arial, sans-serif; cursor: pointer; margin: 8px 0 0 8px; }
+.reset-button:hover { background-color: #edf1f6; }
+#formResult { color: #235e43; font-weight: bold; margin-top: 18px; }
+.info-panel { padding: 25px; background-color: #e9eef4; }
+.contact-help {
+    margin-top: 24px;
+    padding: 25px;
+    background-color: #fff3e7;
+    border-left: 4px solid #d96a26;
+}
+.map-panel { padding: 22px; background-color: #e9eef4; border-radius: 6px; }
+.map-panel h3, .contact-help h3 { margin-top: 0; }
+.map-panel ul { padding-left: 20px; margin-bottom: 0; }
+.map-section { margin-top: 45px; }
+.map-notes { margin-top: 22px; }
+.photo-heading { max-width: none; align-items: center; }
+.campus-photo { margin: 0; }
+.campus-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+.campus-photo figcaption { margin-top: 8px; font-size: 14px; }
+.campus-map { padding: 12px; background-color: white; border: 1px solid #dce3ea; }
+.small { font-size: 14px; margin-top: 6px; }
+footer { background-color: #172d46; color: #e5edf5; padding: 30px 0; text-align: center; }
+footer p { margin-bottom: 8px; }
+.footer-brand { font-size: 23px; font-weight: bold; color: white; }
+footer a { color: #ffc28a; }
+footer a:hover { color: white; }
+.social-links { margin: 16px 0 10px; }
+.social-links strong { display: block; }
+.social-links a { display: inline-block; margin: 0 7px; padding: 4px 0; }
+/* Stack the columns so small screens are easy to read. */
+@media screen and (max-width: 760px) {
+    .hero, .two-columns, .three-columns, .contact-layout { grid-template-columns: 1fr; }
+    .hero { padding: 26px; gap: 25px; }
+    .hero h1 { font-size: 36px; }
+    h1 { font-size: 34px; }
+    nav ul { display: grid; grid-template-columns: 1fr 1fr; }
+    nav a { display: block; padding: 12px 8px; text-align: center; }
+    .event-detail, .form-panel, .club-card, .welcome { padding: 20px; }
+    .card-body h3 { min-height: 0; }
+    .light-link { margin-left: 0; display: block; }
+    .detail-heading { grid-template-columns: 65px 1fr; }
+    .detail-heading h2 { font-size: 24px; }
+    fieldset { padding: 12px; }
+}
+
+/* Events cards: based on Member 2's three-column wireframe. */
+.preview-card { overflow: hidden; }
+.preview-card .card-body { padding: 22px; }
+.preview-card .card-body p { margin-bottom: 10px; font-size: 15px; }
+.preview-card .card-body h3 { margin-bottom: 14px; min-height: 0; }
+.preview-card .event-strip { min-height: 95px; }
+.small-button { font-size: 14px; padding: 9px 14px; margin-top: 8px; }
+.event-info-section { margin-top: 45px; }
+.event-info-section .event-detail { margin: 14px 0; padding: 24px; }
+.event-info-section .event-detail h3 { margin-top: 0; }
+.club-card h4 { font-size: 17px; margin: 22px 0 8px; }
+.club-card ul { padding-left: 20px; margin-top: 6px; }
+.club-card p:last-of-type { margin-top: 20px; }
+@media screen and (max-width: 760px) {
+    .preview-card .event-strip { min-height: 84px; }
+    .event-info-section .event-detail { padding: 20px; }
+}

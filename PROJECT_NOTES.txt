@@ -1,0 +1,57 @@
+CampusConnect | Group 4 | COMP 2680
+TRU student events and activities
+
+Opening the site
+Extract the ZIP, open the CampusConnect folder, and double-click index.html.
+Keep the four HTML pages, styles.css, script.js and the images folder together.
+The pages, photographs, form and campus map work offline. The external links
+open TRU, TRUSU and social media websites.
+
+Project files
+index.html     Home page and three featured event links.
+events.html    Example event cards, dates, venues and schedules.
+clubs.html     Four interest categories and links to student activities.
+contact.html   Contact form, campus map, building codes and entrance guide.
+styles.css     Colours, spacing, form, photos and layouts for all four pages.
+script.js      Shows the submission confirmation and clears old feedback.
+
+Demonstrating the form
+1. Enter Darah123 as the name, demo@mytru.ca as the email, choose a subject
+   and enter a message. Submit. The browser should flag the name.
+2. Change the name to Adeolu Darah and enter demo@gmail.com. Submit. The
+   browser should now flag the email.
+3. Change only the email to demo@mytru.ca and submit. A confirmation pops
+   up. After you press OK, the same confirmation appears under the buttons.
+4. Edit a field to clear the confirmation, or use Clear form to start again.
+
+The name must start with a letter. Accented letters and other writing systems
+are accepted, along with spaces, apostrophes, periods and hyphens after that
+first letter. Both @mytru.ca and @tru.ca pass, including capital letters in
+the domain. The browser checks the format. The form does not verify mailbox
+ownership, send email or save messages. The November event listings are
+examples from the group synopsis.
+
+Photo and map credits
+images/tru-campus.jpg
+    Aerial view of the Kamloops campus. Thompson Rivers University.
+    https://www.flickr.com/photos/thompsonrivers/54324804222/
+    CC BY-NC-SA 2.0: https://creativecommons.org/licenses/by-nc-sa/2.0/
+    Flickr display-size image.
+
+images/back-to-school-bbq.jpg
+    Thompson Rivers University Students' Union (TRUSU), Back-to-School BBQ.
+    https://trusu.ca/campus-life/
+    https://trusu.ca/wp-content/uploads/2025/03/campuslife-backtoschool.jpg
+
+images/clubs-day.jpg
+    Thompson Rivers University Students' Union (TRUSU), Clubs Day.
+    https://trusu.ca/campus-life/clubs-day/
+    https://trusu.ca/wp-content/uploads/2025/03/campuslife-clubsday.jpg
+
+images/campus-map.png
+    Thompson Rivers University, Kamloops campus parking map, October 2026.
+    https://www.tru.ca/transportation/parking.html
+    https://www.tru.ca/__shared/assets/parking-tiers56134.png
+    Interactive campus map: https://www.tru.ca/map.html
+
+Social profiles are linked from the footer of https://www.tru.ca/.
