@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compare sample TRU event dates, times and venues, then open each event’s schedule.">
     <title>Events | CampusConnect</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
@@ -33,9 +34,11 @@
                 <a href="contact.html#campus-map">Find a building on the campus map</a>
             </div>
             <figure class="campus-photo">
-                <img src="images/back-to-school-bbq.jpg" width="1080" height="400"
-                     alt="Students and event booths spread across the lawn at the Back-to-School BBQ.">
-                <figcaption>Back-to-School BBQ on campus. Photo by <a href="https://trusu.ca/campus-life/">TRUSU</a>.</figcaption>
+                <a class="photo-link" href="#event-schedule" aria-label="Go to the event timetable">
+                    <img src="images/back-to-school-bbq.jpg" width="1080" height="400"
+                         alt="Students and event booths spread across the lawn at the Back-to-School BBQ.">
+                </a>
+                <figcaption>Select the BBQ photo to see the timetable. Photo by <a href="https://trusu.ca/campus-life/">TRUSU</a>.</figcaption>
             </figure>
         </section>
         <p class="notice">These are <strong>sample event listings</strong> based on our project synopsis, not confirmed TRU events. Their November 2026 dates have already passed. We will replace them with current information before launching a real events website.</p>
@@ -88,7 +91,32 @@
             </div>
         </section>
 
-        <!-- Links above jump to these event descriptions on this same page. -->
+        <section id="event-schedule">
+            <h2>Compare event times</h2>
+            <p>Your local date and time <span id="eventClock"></span></p>
+            <table class="schedule">
+                <caption>November 2026 sample timetable</caption>
+                <thead>
+                    <tr><th scope="col">Event</th><th scope="col">Date and time</th><th scope="col">Venue</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row"><a href="#social">Welcome Back Social</a></th>
+                        <td>Nov 6<br>5:00 PM – 8:00 PM</td><td>TRU Student Union Building</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="#career">Career Fair 2026</a></th>
+                        <td>Nov 10<br>10:00 AM – 3:00 PM</td><td>TRU Gymnasium</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="#culture">International Student Night</a></th>
+                        <td>Nov 12<br>6:00 PM – 9:00 PM</td><td>TRU Cafeteria</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- The cards and timetable both link to these details. -->
         <section class="event-info-section">
             <h2>More about these events</h2>
             <article class="event-detail" id="social">
@@ -119,6 +147,7 @@
             <p class="footer-brand">CampusConnect</p>
             <p>Find your people. Be part of campus life.</p>
             <p>2026 · Group 4 · COMP 2680</p>
+            <p class="small">Page last updated <span id="lastUpdated"></span></p>
             <p class="small">Student project for Thompson Rivers University. Not an official TRU website.</p>
             <p class="social-links">
                 <strong>Follow TRU</strong>

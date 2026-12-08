@@ -44,7 +44,7 @@ section { margin: 35px 0; }
     background-color: #203c58;
     color: white;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 35px;
     align-items: center;
     padding: 45px;
@@ -66,11 +66,12 @@ section { margin: 35px 0; }
     text-decoration: none;
     font: bold 16px Arial, sans-serif;
     cursor: pointer;
+    transition: background-color 0.25s;
 }
-.button:hover { color: #172d46; background-color: #ffc992; }
+.button:hover, .button:focus { color: #172d46; background-color: #ffc992; }
 .notice { padding: 12px 16px; background-color: #edf1f6; border-left: 4px solid #617b94; font-size: 14px; }
-.three-columns { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
-.two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.three-columns { display: grid; grid-template-columns: 1fr; gap: 22px; }
+.two-columns { display: grid; grid-template-columns: 1fr; gap: 28px; }
 .card, .club-card, .event-detail, .form-panel { background-color: white; border: 1px solid #dce3ea; border-radius: 6px; }
 .event-strip { padding: 22px; background-color: #dae7ee; }
 .career { background-color: #f4e3d1; }
@@ -95,7 +96,13 @@ section { margin: 35px 0; }
 table { width: 100%; border-collapse: collapse; }
 caption { text-align: left; font-weight: bold; margin-bottom: 10px; }
 th, td { border: 1px solid #d5dfe8; text-align: left; padding: 10px; }
-th { width: 25%; }
+.schedule th, .schedule td { width: 33.33%; }
+.schedule thead th { color: white; background-color: hsla(211, 50%, 22%, 1); }
+.schedule a:link { color: #184b71; }
+.schedule a:visited { color: #594774; }
+.schedule a:hover, .schedule a:focus { color: #8a431e; }
+.schedule a:active { color: #5c2b10; }
+#eventClock { font-weight: bold; }
 tr:nth-child(odd) { background-color: #f1f5f8; }
 .club-card { padding: 30px; border-top: 5px solid #64849a; }
 #sports { border-top-color: #c87a39; }
@@ -103,7 +110,7 @@ tr:nth-child(odd) { background-color: #f1f5f8; }
 #volunteering { border-top-color: #659181; }
 li { margin-bottom: 6px; }
 nav li { margin-bottom: 0; }
-.contact-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 28px; }
+.contact-layout, .map-notes { display: flex; flex-direction: column; gap: 28px; }
 .form-panel { margin: 0; padding: 30px; }
 fieldset { border: 1px solid #d5dfe8; padding: 20px; margin: 20px 0; min-width: 0; }
 legend { font-weight: bold; padding: 0 8px; }
@@ -122,6 +129,7 @@ input:focus:invalid, textarea:focus:invalid, select:focus:invalid { border-color
 .reset-button { background-color: white; color: #20334a; border: 1px solid #a7b7c6; border-radius: 4px; padding: 12px 20px; font: bold 16px Arial, sans-serif; cursor: pointer; margin: 8px 0 0 8px; }
 .reset-button:hover { background-color: #edf1f6; }
 #formResult { color: #235e43; font-weight: bold; margin-top: 18px; }
+#formResult.form-error { color: #98302e; }
 .info-panel { padding: 25px; background-color: #e9eef4; }
 .contact-help {
     margin-top: 24px;
@@ -153,13 +161,74 @@ footer a:hover { color: white; }
 .social-links { margin: 16px 0 10px; }
 .social-links strong { display: block; }
 .social-links a { display: inline-block; margin: 0 7px; padding: 4px 0; }
-/* Stack the columns so small screens are easy to read. */
+.photo-link, .map-link { display: block; }
+.photo-link img { opacity: 0.88; transition: opacity 0.25s; }
+.photo-link:hover img, .photo-link:focus img { opacity: 1; }
+
+/* Following an event link briefly highlights the matching details. */
+.event-detail:target { animation: highlight-event 1.6s ease-out; }
+@keyframes highlight-event {
+    from { background-color: #ffe0b8; }
+    to { background-color: white; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .event-detail:target { animation: none; }
+    .photo-link img, .button { transition: none; }
+}
+
+.tour-intro {
+    background-color: #203c58;
+    background-image: url("images/tru-campus.jpg");
+    background-position: center;
+    background-size: cover;
+    border-radius: 6px;
+}
+.tour-notes {
+    padding: 24px;
+    min-height: 100%;
+    border-radius: 6px;
+    color: white;
+    background-color: rgba(20, 42, 62, 0.88);
+}
+.tour-notes h2 { margin-top: 0; text-shadow: 1px 1px 2px #182639; }
+.tour-notes ol { margin-bottom: 0; padding-left: 22px; }
+.tour-notes a { color: white; }
+.tour-player { margin: 0; min-width: 0; align-self: center; }
+.tour-player video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(23, 45, 70, 0.24);
+}
+.tour-player figcaption { margin-top: 8px; font-size: 14px; }
+
+/* Clubs uses floats. Clearing each pair starts the next row below both cards. */
+.clubs-heading::after, .club-pair::after, .clubs-page nav ul::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.club-pair .club-card { margin-bottom: 18px; }
+@media screen and (min-width: 761px) {
+    .hero, .two-columns { grid-template-columns: 1fr 1fr; }
+    .three-columns { grid-template-columns: 1fr 1fr 1fr; }
+    .contact-layout, .map-notes { flex-direction: row; align-items: flex-start; }
+    .contact-layout .form-panel { flex: 2; min-width: 0; }
+    .contact-layout aside, .map-notes .map-panel { flex: 1; min-width: 0; }
+    .club-heading-text, .club-pair .club-card:first-of-type { float: left; width: 48.5%; }
+    .clubs-heading .campus-photo, .club-pair .club-card:last-of-type { float: right; width: 48.5%; }
+}
+
 @media screen and (max-width: 760px) {
-    .hero, .two-columns, .three-columns, .contact-layout { grid-template-columns: 1fr; }
     .hero { padding: 26px; gap: 25px; }
     .hero h1 { font-size: 36px; }
     h1 { font-size: 34px; }
     nav ul { display: grid; grid-template-columns: 1fr 1fr; }
+    .clubs-page nav ul { display: block; }
+    .clubs-page nav li { float: left; width: 50%; }
+    .contact-page nav ul { display: flex; flex-wrap: wrap; }
+    .contact-page nav li { flex: 0 0 50%; }
     nav a { display: block; padding: 12px 8px; text-align: center; }
     .event-detail, .form-panel, .club-card, .welcome { padding: 20px; }
     .card-body h3 { min-height: 0; }
@@ -167,6 +236,7 @@ footer a:hover { color: white; }
     .detail-heading { grid-template-columns: 65px 1fr; }
     .detail-heading h2 { font-size: 24px; }
     fieldset { padding: 12px; }
+    .schedule th, .schedule td { padding: 6px; font-size: 14px; }
 }
 
 /* Events cards: based on Member 2's three-column wireframe. */

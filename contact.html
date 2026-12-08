@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Try the CampusConnect student contact form and find event venues on the TRU Kamloops campus map.">
     <title>Contact | CampusConnect</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body class="contact-page">
     <header id="top">
         <div class="container header-content">
             <a class="brand" href="index.html">Campus<span>Connect</span></a>
@@ -33,9 +34,7 @@
             <section class="form-panel">
                 <h2 id="contactFormHeading">Contact form</h2>
                 <p>All fields are required. This class demo checks your entries in the browser. It does not send or save your message.</p>
-                <!-- HTML checks the required fields before the JavaScript runs. -->
-                <form aria-labelledby="contactFormHeading" onsubmit="showMessage(); return false;"
-                      oninput="clearMessage()" onreset="clearMessage()">
+                <form id="contactForm" aria-labelledby="contactFormHeading">
                     <fieldset>
                         <legend>Your message</legend>
                         <label for="studentName">Name</label>
@@ -98,15 +97,17 @@
             <h2 id="mapHeading">Find your way around TRU Kamloops</h2>
             <p>Use the building codes to find a venue and the colour key to find parking. For a closer look, open the full-size image below.</p>
             <figure class="campus-photo campus-map">
-                <img src="images/campus-map.png" width="5100" height="3300"
-                     alt="Map of TRU Kamloops showing buildings, parking lots and entrance gates. The lists below describe the event locations and gates.">
+                <a class="map-link" href="images/campus-map.png" aria-label="View the full-size Kamloops campus map">
+                    <img src="images/campus-map-preview.png" width="1360" height="880"
+                         alt="Map of TRU Kamloops showing buildings, parking lots and entrance gates. The lists below describe the event locations and gates.">
+                </a>
                 <figcaption>
                     Campus and parking map, October 2026. Source: <a href="https://www.tru.ca/transportation/parking.html">Thompson Rivers University</a>.
                     <a href="images/campus-map.png">Open the full-size map</a> or <a href="https://www.tru.ca/map.html">use TRU’s interactive campus map</a>.
                 </figcaption>
             </figure>
 
-            <div class="two-columns map-notes">
+            <div class="map-notes">
                 <div class="map-panel">
                     <h3>Places from our Events page</h3>
                     <ul>
@@ -132,6 +133,7 @@
             <p class="footer-brand">CampusConnect</p>
             <p>Find your people. Be part of campus life.</p>
             <p>2026 · Group 4 · COMP 2680</p>
+            <p class="small">Page last updated <span id="lastUpdated"></span></p>
             <p class="small">Student project for Thompson Rivers University. Not an official TRU website.</p>
             <p class="social-links">
                 <strong>Follow TRU</strong>

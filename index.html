@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore sample student events, club activities and directions for Thompson Rivers University’s Kamloops campus.">
     <title>Home | CampusConnect</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
@@ -72,6 +73,27 @@
             </article>
             </div>
         </section>
+        <section class="two-columns campus-tour" id="campus-tour">
+            <div class="tour-intro">
+                <div class="tour-notes">
+                    <h2>A quick guide to CampusConnect</h2>
+                    <p>This 18-second silent tour shows three places to start.</p>
+                    <ol>
+                        <li><a href="events.html#event-schedule">Compare sample event times.</a></li>
+                        <li><a href="clubs.html#sports">Explore sports and recreation.</a></li>
+                        <li><a href="contact.html#campus-map">Find a venue on the campus map.</a></li>
+                    </ol>
+                </div>
+            </div>
+            <figure class="tour-player">
+                <video controls preload="metadata" poster="media/campus-guide.jpg"
+                       width="960" height="540" aria-label="CampusConnect student guide">
+                    <source src="media/campus-guide.mp4" type="video/mp4">
+                    <a href="media/campus-guide.mp4">Open the campus guide video</a>.
+                </video>
+                <figcaption>Photos by TRUSU. Campus map by Thompson Rivers University.</figcaption>
+            </figure>
+        </section>
         <section class="welcome two-columns">
             <div>
                 <p class="eyebrow">MORE THAN CLASSES</p>
@@ -89,6 +111,7 @@
             <p class="footer-brand">CampusConnect</p>
             <p>Find your people. Be part of campus life.</p>
             <p>2026 · Group 4 · COMP 2680</p>
+            <p class="small">Page last updated <span id="lastUpdated"></span></p>
             <p class="small">Student project for Thompson Rivers University. Not an official TRU website.</p>
             <p class="social-links">
                 <strong>Follow TRU</strong>

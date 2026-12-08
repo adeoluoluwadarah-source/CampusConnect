@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore academic, sports, arts and volunteer activities for Thompson Rivers University students in Kamloops.">
     <title>Clubs & Activities | CampusConnect</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body class="clubs-page">
     <header id="top">
         <div class="container header-content">
             <a class="brand" href="index.html">Campus<span>Connect</span></a>
@@ -25,23 +26,25 @@
     </nav>
     <main class="container">
         <!-- Member 3's four categories, simplified to match our course and project synopsis. -->
-        <section class="page-heading photo-heading two-columns">
-            <div>
+        <section class="page-heading photo-heading clubs-heading">
+            <div class="club-heading-text">
                 <p class="eyebrow">FIND YOUR COMMUNITY</p>
                 <h1>Clubs &amp; Activities</h1>
                 <p>Discover interests, learn something new, and get involved in student life at TRU.</p>
             </div>
             <figure class="campus-photo">
-                <img src="images/clubs-day.jpg" width="1080" height="400"
-                     alt="Students talking to club members at tables on the grass during Clubs Day.">
-                <figcaption>Clubs Day at TRU. Photo by <a href="https://trusu.ca/campus-life/clubs-day/">TRUSU</a>.</figcaption>
+                <a class="photo-link" href="#get-involved" aria-label="Jump to how to get involved">
+                    <img src="images/clubs-day.jpg" width="1080" height="400"
+                         alt="Students talking to club members at tables on the grass during Clubs Day.">
+                </a>
+                <figcaption>Select the Clubs Day photo for tips on joining in. Photo by <a href="https://trusu.ca/campus-life/clubs-day/">TRUSU</a>.</figcaption>
             </figure>
         </section>
         <p class="notice">These are examples of activities students may explore, not a live list of active clubs. Check TRU or TRUSU for up-to-date club names and schedules.</p>
 
         <section>
             <h2>Explore your interests</h2>
-            <div class="two-columns">
+            <div class="club-pair">
                 <article class="club-card" id="academic">
                     <p class="eyebrow">LEARN TOGETHER</p>
                     <h3>Academic clubs</h3>
@@ -68,6 +71,8 @@
                     <p><strong>Getting involved:</strong> Check recreation notices for current times, costs, and equipment.</p>
                     <a href="https://tru.ca/recreation">Explore TRU recreation</a>
                 </article>
+            </div>
+            <div class="club-pair">
                 <article class="club-card" id="arts">
                     <p class="eyebrow">SHARE YOUR CREATIVITY</p>
                     <h3>Arts &amp; culture</h3>
@@ -113,6 +118,7 @@
             <p class="footer-brand">CampusConnect</p>
             <p>Find your people. Be part of campus life.</p>
             <p>2026 · Group 4 · COMP 2680</p>
+            <p class="small">Page last updated <span id="lastUpdated"></span></p>
             <p class="small">Student project for Thompson Rivers University. Not an official TRU website.</p>
             <p class="social-links">
                 <strong>Follow TRU</strong>
